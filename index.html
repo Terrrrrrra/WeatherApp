@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast Premium - 실시간 날씨 & 미세먼지</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container" id="bg-gradient">
+        <div class="glass-card">
+            <header>
+                <h1 id="city-name">서울</h1>
+                <p id="current-date">2026. 04. 21</p>
+            </header>
+
+            <main class="main-weather">
+                <div class="weather-icon" id="main-icon">
+                    <i class="fas fa-sun"></i>
+                </div>
+                <div class="temp-display">
+                    <span id="current-temp">24</span><span class="unit">°</span>
+                </div>
+                <p id="weather-status">맑음</p>
+            </main>
+
+            <section class="info-grid">
+                <div class="info-item">
+                    <i class="fas fa-smog"></i>
+                    <p>미세먼지</p>
+                    <h3 id="dust-value">-</h3>
+                    <span id="dust-status">로딩 중</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-wind"></i>
+                    <p>풍속</p>
+                    <h3 id="wind-speed">-</h3>
+                    <span>km/h</span>
+                </div>
+            </section>
+
+            <section class="forecast-section">
+                <h3>7일 예보</h3>
+                <div class="forecast-list" id="forecast-list">
+                    <!-- 예보 아이템이 여기에 추가됩니다 -->
+                </div>
+            </section>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
